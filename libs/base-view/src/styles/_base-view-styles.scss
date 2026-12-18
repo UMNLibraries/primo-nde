@@ -145,3 +145,15 @@ div.record-indication-cont:has(
 .top-bar-background-image h1 {
   display: none;
 }
+
+// Force the online access section to be at the top of the full services.
+// Note that this will not affect tab order or screen reader order.
+.full-view-content mat-accordion {
+  display: flex;
+  flex-direction: column;
+
+  // stylelint-disable-next-line selector-id-pattern
+  #nui\.getit\.service_viewit {
+    order: -1;
+  }
+}
