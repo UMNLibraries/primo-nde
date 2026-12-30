@@ -5,6 +5,7 @@ import {
   DigitalDeliveryComponent,
 } from '@umn-nde/illiad';
 import { FooterComponent } from './footer/footer.component';
+import { AboutFinesFeesLinkComponent } from './about-fines-fees-link/about-fines-fees-link.component';
 
 /**
  * Map custom components to Primo NDE components here.
@@ -19,4 +20,5 @@ export const selectorComponentMap: typeof baseSelectorComponentMap = new Map([
   ['nde-loans-overview-after', DigitalDeliveryComponent],
   ['nde-view-it-after', TwinCitiesProblemReportLinkComponent],
   ['nde-footer-after', FooterComponent],
+  ['nde-fines-overview-bottom', AboutFinesFeesLinkComponent],
 ]);
