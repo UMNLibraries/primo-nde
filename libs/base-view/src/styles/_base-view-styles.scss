@@ -157,3 +157,15 @@ div.record-indication-cont:has(
     order: -1;
   }
 }
+
+// hide the facet panel close button in non-mobile viewports
+@media (width >= 600px) {
+  #close-facet-panel {
+    display: none;
+  }
+}
+
+// fix container width to accommodate custom close button label
+.side-nav-filters-actions {
+  padding-inline: 0.5rem !important;
+}
